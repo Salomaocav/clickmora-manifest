@@ -1,0 +1,1 @@
+# clickmora-manifest

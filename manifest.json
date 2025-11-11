@@ -1,0 +1,21 @@
+{
+  "name": "Click Mora",
+  "short_name": "ClickMora",
+  "description": "Simplifique a gestão de encomendas no seu condomínio. Receba notificações instantâneas e gerencie entregas com segurança.",
+  "start_url": "https://clickmora.com.br/?source=pwabuilder",
+  "display": "standalone",
+  "background_color": "#FFFFFF",
+  "theme_color": "#0B5FFF",
+  "icons": [
+    {
+      "src": "https://i.ibb.co/TX1YB36/clickmora-icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "https://i.ibb.co/wNm4YNrx/clickmora-icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
